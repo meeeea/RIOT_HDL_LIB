@@ -1,6 +1,6 @@
 `timescale 1ns / 1ps
 //////////////////////////////////////////////////////////////////////////////////
-// Company: 
+// Company: Riot Operations
 // Engineer: Justin Hutchens
 // 
 // Create Date: 11/28/2026 11:23:07 PM
